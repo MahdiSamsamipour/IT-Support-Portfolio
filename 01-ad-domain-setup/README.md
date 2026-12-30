@@ -23,12 +23,12 @@ Set static IP `192.168.10.20` on `PC01` with `192.168.10.10` as the Preferred DN
 - `nslookup corp.local` returned `192.168.10.10` (`Server: UnKnown` shows up since there's no Reverse Lookup Zone set up yet).
 - `ping 192.168.10.10` succeeded with `<1ms` response and `0%` loss.
 
-![DNS and Ping Test](3.jpg)
+![DNS and Ping Test](3.png)
 
 ### 4. Domain Join
 Renamed the Windows 11 machine to `PC01`, joined it to `corp.local`, and rebooted.
 
-![PC01 Domain Join](4.jpg)
+![PC01 Domain Join](4.png)
 
 ### 5. ADUC Check
 Opened Active Directory Users and Computers on `DC-01` and confirmed `PC01` showed up under the `Computers` container.
