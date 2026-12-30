@@ -27,9 +27,9 @@ Created a second GPO (`Map-HR-Drive`) on the `HR` OU for `H:`, moved Sarah to `H
 ### 5. Offboarding (`DC-01`)
 Disabled Sarah's account instead of deleting it (to keep audit logs and file ownership), added an offboarding date to the Description field, removed `SG-HR`, and moved the account to `Disabled Users`. Confirmed `Sarah-Sales-Report.txt` stayed intact.
 
-![Disabled Account in ADUC](2.5.png)
+![Disabled Account in ADUC](2.5.1.png)
 
 ### 6. Sign-In Block Check (`PC01`)
 Tried logging back into `PC01` with `s.jenkins` and verified Windows blocked sign-in with the `Your account has been disabled` message.
 
-![Account Disabled Error on PC01](2.6.png)
+![Account Disabled Error on PC01](2.5.2.png)
